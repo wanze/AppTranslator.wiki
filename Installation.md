@@ -43,3 +43,18 @@ cmake .
 make
 make install
 ```
+
+## Apache Solr
+```bash
+wget http://www.us.apache.org/dist/lucene/solr/5.3.1/solr-5.3.1.tgz
+tar zxf solr-5.3.1.tgz
+rm solr-5.3.1.tgz
+```
+
+## Flask, python microframework
+
+Flask is used by the web-app (frontend) to interact with the translation framework:
+```bash
+sudo apt-get install python-pip
+pip install flask
+```
