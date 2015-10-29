@@ -1,6 +1,4 @@
-# Installation
-
-This section describes how to install the translation system with all dependencies. It assumes that all software is installed in the same directory.
+This page describes how to install the translation system with all dependencies. It assumes that all software is installed in the same directory.
 
 Clone this repository
 ```git clone https://github.com/wanze/AppTranslator.git```
