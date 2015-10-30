@@ -35,7 +35,7 @@ cd mosesdecoder
 ./bjam --with-boost=/usr/local/boost_1_59_0
 ```
 
-Install World-Aligner mgiza:
+## Install World-Aligner mgiza:
 ```bash
 git clone https://github.com/moses-smt/mgiza
 cd mgiza/mgizaapp
@@ -43,6 +43,17 @@ cmake .
 make
 make install
 ```
+
+Moses will use mgiza to align words and needs some scripts from mgiza in a single directory. Big thanks to Daniel Seita mentioning this step in [this blog post](http://danieltakeshi.github.io/2014/11/19/brain-dump-successfully-installing-and-running-the-moses-statistical-machine-translation-system/)
+
+Execute the following steps:
+```bash
+cd mosesdecoder
+mkdir word_align_tools  
+cp ~/mgiza/mgizapp/bin/* word_align_tools/  
+cp ~/mgiza/mgizapp/scripts/merge_alignment.py word_align_tools/
+```
+Modify the paths if mgiza is not installed in your home directory.
 
 ## Apache Solr
 ```bash
